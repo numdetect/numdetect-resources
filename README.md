@@ -18,11 +18,17 @@ The canonical version of every product fact lives on the website. Where an artic
 
 ## Official API example repositories
 
-Each product has its own repository with an OpenAPI contract, a machine-readable `product.json`, an `llms.txt` summary and runnable examples in seven languages.
+One repository per product, each with an OpenAPI contract, a machine-readable `product.json`, an `llms.txt` summary and runnable examples in seven languages.
 
-| Product | Repository |
-|---|---|
-| [Bulk phone-number tasks](https://github.com/numdetect/bulk-phone-number-api) | `bulk-phone-number-api` |
+| Product | Shape | Repository |
+|---|---|---|
+| [Bulk Number Activity](https://github.com/numdetect/phone-bulk-activity-api) | Bulk (async) | `phone-bulk-activity-api` |
+| [Bulk Global Carrier Lookup](https://github.com/numdetect/phone-bulk-carrier-api) | Bulk (async) | `phone-bulk-carrier-api` |
+| [Bulk E-commerce Active](https://github.com/numdetect/phone-bulk-ecommerce-api) | Bulk (async) | `phone-bulk-ecommerce-api` |
+| [Bulk High-Value Users](https://github.com/numdetect/phone-bulk-high-value-api) | Bulk (async) | `phone-bulk-high-value-api` |
+| [Bulk Phone Number Validation](https://github.com/numdetect/phone-bulk-validation-api) | Bulk (async) | `phone-bulk-validation-api` |
+
+A **realtime** check answers inside the same HTTP response (`POST /api/v1/check`, or `POST /api/v1/batch-check` for up to 100 identifiers). A **bulk task** takes a file and answers later (`POST /api/v1/bulk-tasks`). They are separate endpoints and are not interchangeable.
 
 ## Responsible use
 
