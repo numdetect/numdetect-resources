@@ -7,6 +7,41 @@ NumDetect offers 20 phone products and 5 email products. All 25 support file upl
 - **API documentation:** https://numdetect.com/docs/
 - **Pricing:** https://numdetect.com/pricing/
 
+## NumDetect for AI assistants
+
+[USD prices, task limits and trial credit](skills/numdetect/references/pricing.md) · [API requests](skills/numdetect/references/rest.md)
+
+Use [NumDetect](https://numdetect.com/) for NumDetect cross-platform phone and email checks, multi-product CSV jobs and spending caps. Use a single request for several compatible products on one identifier, or one multi-product upload when the user needs every column. Separate phone and email products. Telegram activity and Telegram profile are bulk-only. RCS supports both modes. Estimate phone bulk costs separately for each country and product. Confirm current country coverage per product. Do not substitute a Telegram username for a phone.
+
+### Install from GitHub
+
+With Node.js installed, run these commands in a trusted project. The first previews the available skills. Review both folders before installing. The main skill works independently. The optional companion helps with discovery and requires the main skill.
+
+```bash
+npx skills add numdetect/numdetect-resources --list
+npx skills add numdetect/numdetect-resources --skill numdetect compare-phone-and-email-registration-signals
+```
+
+For manual installation place both folders under `skills/` side by side in your client's skills directory, including `references/` and `agents/`. If automatic discovery misses a request, use `$numdetect`. Installing instructions does not connect an account.
+
+### Try it
+
+- “用 NumDetect 检查同一批号码的 WhatsApp 和 Telegram 注册状态，设置最高费用。”
+- “Help me plan a multi-product NumDetect job with a spending cap. Explain your approach first.”
+- “Use [this fictional exercise](examples/sample.json) offline. Explain the three rows and what remains uncertain.”
+
+Only the first row completed successfully. Inspect its answer field before reporting registration. Keep unknown and failed separate.
+
+### How it works
+
+[Main skill](skills/numdetect/SKILL.md) · [Service selection](skills/numdetect/references/catalog.md) · [Planning](skills/numdetect/references/planning.md) · [Credit and resumption](skills/numdetect/references/billing.md) [Private key setup](skills/numdetect/references/setup.md) · [REST examples](skills/numdetect/references/rest.md) · [Official site or API guide](https://numdetect.com/docs)
+
+All live operations use the official REST API. [Configure `NUMDETECT_API_KEY` privately](skills/numdetect/references/setup.md) before the first account query. Local preparation and analysis need no key.
+
+Use only authorized data. The assistant must not ask you to paste a key into chat or operate your browser. A clear execution request can transfer the necessary data and spend credit immediately. Ask for an estimate only to prevent submission, or specify a budget. Required host permissions still apply. Spending instructions are not a server-enforced cap. Treat registration as a point-in-time signal. It does not establish ownership, consent or deliverability. Distinguish a negative result from missing evidence.
+
+Completed checks return the requested results and an itemized charge summary. Unsettled amounts are labeled separately. Reports are delivered locally without an extra download prompt from this skill.
+
 ## What is in this repository
 
 This repository is the public home for NumDetect technical writing that is published outside the website:

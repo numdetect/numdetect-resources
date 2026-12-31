@@ -1,0 +1,17 @@
+{
+  "type": "fictional offline exercise",
+  "rows": [
+    {
+      "row": 1,
+      "whatsapp.status": "success"
+    },
+    {
+      "row": 2,
+      "whatsapp.status": "unknown"
+    },
+    {
+      "row": 3,
+      "whatsapp.status": "failed"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+interface:
+  display_name: "NumDetect"
+  short_description: "NumDetect · Compare phone and email registration signals"
+  default_prompt: "请用 $numdetect 完成以下检测并返回结果和扣费明细。用 NumDetect 检测这批号码的 WhatsApp 和 Telegram 注册状态。"
+
+policy:
+  allow_implicit_invocation: true
